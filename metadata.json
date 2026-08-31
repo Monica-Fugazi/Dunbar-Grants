@@ -1,0 +1,6 @@
+{
+  "name": "Dunbar Grant Recipe Book & AI Bot Automation",
+  "description": "AI-powered web extraction and monitoring platform replacing Browse AI, specialized for Dunbar Grant recipes, automated web bots, and intelligent grant discovery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
